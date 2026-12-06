@@ -1,0 +1,23 @@
+name: AdminLogin
+version: 1.0
+main: pl.moje.adminlogin.Main
+api-version: '1.20'
+description: Logowanie tylko dla administratorow
+
+commands:
+  adminlogin:
+    description: Logowanie administratora
+    usage: /adminlogin <haslo>
+    aliases: [alogin]
+  adminpass:
+    description: Ustawianie hasla administratora
+    usage: /adminpass <nick> <haslo>
+    permission: adminlogin.manage
+
+permissions:
+  adminlogin.wymagane:
+    description: Kto ma ta permisje, musi uzyc /adminlogin (OP tez)
+    default: false
+  adminlogin.manage:
+    description: Ustawianie hasel adminow
+    default: op

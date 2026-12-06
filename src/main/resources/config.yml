@@ -1,0 +1,22 @@
+# Kto musi się logować? Każdy OP oraz każdy z permisją: adminlogin.wymagane
+# (w LuckPerms: /lp group admin permission set adminlogin.wymagane true)
+
+timeout-sekundy: 60
+max-prob: 5
+min-dlugosc-hasla: 8
+
+wiadomosci:
+  prosba: "&cAdministratorze, użyj /adminlogin <hasło> aby się zalogować"
+  brak-hasla: "&cNie masz ustawionego hasła admina. Poproś właściciela (konsola: adminpass <nick> <hasło>)"
+  uzycie: "&cUżycie: /adminlogin <hasło>"
+  juz-zalogowany: "&cJesteś już zalogowany jako admin!"
+  zalogowano: "&2Zalogowano jako administrator!"
+  zle-haslo: "&cNiepoprawne hasło! Pozostało prób: %ile%"
+  za-duzo-prob: "&cZa dużo nieudanych prób logowania!"
+  timeout: "&cCzas na zalogowanie minął!"
+  zablokowane: "&cNajpierw użyj /adminlogin <hasło>!"
+  nick-zajety: "&cGracz o tym nicku jest już na serwerze!"
+  pass-uzycie: "&cUżycie: /adminpass <nick> <hasło>"
+  pass-krotkie: "&cHasło jest za krótkie (minimum %min% znaków)!"
+  pass-ustawione: "&aUstawiono hasło admina dla %nick%."
+  pass-brak-uprawnien: "&cNajpierw się zaloguj (/adminlogin)."
